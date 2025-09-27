@@ -1,0 +1,8 @@
+ - cd affiliate-react-app
+ - npm install
+ - npx serve -s build
+
+or, if you want to run in development mode (after installing react-scripts):
+ - npx react-scripts start
+
+

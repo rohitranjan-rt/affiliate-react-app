@@ -1,0 +1,57 @@
+/* Moved from src/AffiliateLinksList.css */
+.affiliate-header {
+  background: #f0f0f0;
+  padding: 24px 0;
+  margin-bottom: 32px;
+  border-bottom: 2px solid #eee;
+}
+.affiliate-footer {
+  background: #f5f5f5;
+  text-align: center;
+  padding: 16px 0;
+  border-top: 2px solid #eee;
+  margin-top: 32px;
+}
+
+.affiliate-body {
+  background: lightblue;
+  padding: 24px 0;
+  margin-bottom: 32px;
+  border-bottom: 2px solid #eee;
+}
+
+.affiliate-header-title {
+  text-align: center;
+  font-size: 32px;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.affiliate-flex {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.affiliate-card {
+  border: 1px solid #ddd;
+  padding: 16px;
+  margin: 16px;
+  border-radius: 8px;
+  max-width: 100px;
+}
+
+.affiliate-image {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.affiliate-title {
+  font-size: 18px;
+}
+
+
+
+.affiliate-footer-text {
+  color: #888;
+}
