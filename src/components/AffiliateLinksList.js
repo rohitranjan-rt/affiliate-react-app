@@ -6,6 +6,7 @@ import AffiliateLinkCard from './AffiliateLinkCard';
 
 function AffiliateLinksList({ affiliateLinks }) {
   return (
+  console.log(affiliateLinks),
     <div>
      <Link to="/add">Add Affiliate Link</Link>
       <div className="affiliate-flex">
